@@ -1,0 +1,21 @@
+[project]
+name = "handaccordion"
+version = "0.1.0"
+description = "Turn your MacBook into an accordion: lid angle = bellows, keyboard = keys"
+requires-python = ">=3.10"
+dependencies = [
+    "hidapi>=0.14",
+    "pynput>=1.7.6",
+    "sounddevice>=0.4.6",
+    "numpy>=1.24",
+]
+
+[project.scripts]
+handaccordion = "handaccordion.app:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["handaccordion"]
